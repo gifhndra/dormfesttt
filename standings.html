@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dormfest Arsana | Live Standings</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">DORMFEST ARSANA</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+                <li><a href="standings.html" class="active"><i class="fas fa-trophy"></i> Live Standings</a></li>
+                <li><a href="match-center.html"><i class="fas fa-futbol"></i> Match Center</a></li>
+                <li><a href="statistics.html"><i class="fas fa-chart-bar"></i> Statistik</a></li>
+                <li><a href="information.html"><i class="fas fa-info-circle"></i> Information</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Standings Section -->
+    <section class="page-section">
+        <div class="container">
+            <h1 class="page-title">🏆 Live Standings</h1>
+            <p class="page-subtitle">Peringkat sementara berdasarkan perolehan poin</p>
+            
+            <div class="standings-table-container">
+                <table class="standings-table">
+                    <thead>
+                        <tr>
+                            <th>Peringkat</th>
+                            <th>Tim</th>
+                            <th>Asrama</th>
+                            <th>Menang</th>
+                            <th>Poin</th>
+                            <th>Grafik</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="rank-highlight">
+                            <td>🥇 1</td>
+                            <td><strong>Garuda Perkasa</strong></td>
+                            <td>CBDR 3</td>
+                            <td>8</td>
+                            <td>48</td>
+                            <td>
+                                <div class="mini-bar">
+                                    <div class="mini-fill" style="width: 100%;"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>🥈 2</td>
+                            <td><strong>Elang Emas</strong></td>
+                            <td>CBDR 5</td>
+                            <td>7</td>
+                            <td>42</td>
+                            <td>
+                                <div class="mini-bar">
+                                    <div class="mini-fill" style="width: 87%;"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>🥉 3</td>
+                            <td><strong>Naga Api</strong></td>
+                            <td>CBDR 2</td>
+                            <td>6</td>
+                            <td>36</td>
+                            <td>
+                                <div class="mini-bar">
+                                    <div class="mini-fill" style="width: 75%;"></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td><strong>Serigala Biru</strong></td>
+                            <td>CBDR 4</td>
+                            <td>5</td>
+                            <td>30</td>
+                            <td>
+                                <div class="mini-bar">
+                                    <div class="mini-fill" style="width: 62%;"></div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Chart -->
+            <div class="chart-container">
+                <h3>📊 Grafik Perolehan Kemenangan</h3>
+                <canvas id="winsChart"></canvas>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dormfest Arsana · Panitia CBDR · #ArsanaBersatu</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Chart.js untuk grafik kemenangan
+        const ctx = document.getElementById('winsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Garuda Perkasa', 'Elang Emas', 'Naga Api', 'Serigala Biru'],
+                datasets: [{
+                    label: 'Jumlah Kemenangan',
+                    data: [8, 7, 6, 5],
+                    backgroundColor: ['#c1532c', '#d99e6a', '#b47b54', '#8b6b4d'],
+                    borderColor: '#3b261b',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 10
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

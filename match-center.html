@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dormfest Arsana | Match Center</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">DORMFEST ARSANA</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Beranda</a></li>
+                <li><a href="standings.html"><i class="fas fa-trophy"></i> Live Standings</a></li>
+                <li><a href="match-center.html" class="active"><i class="fas fa-futbol"></i> Match Center</a></li>
+                <li><a href="statistics.html"><i class="fas fa-chart-bar"></i> Statistik</a></li>
+                <li><a href="information.html"><i class="fas fa-info-circle"></i> Information</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-section">
+        <div class="container">
+            <h1 class="page-title">🎯 Match Center</h1>
+            
+            <!-- Filter -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="day1">Hari 1 (Jumat)</button>
+                <button class="filter-btn" data-filter="day2">Hari 2 (Sabtu)</button>
+            </div>
+
+            <!-- Live Score -->
+            <div class="live-score-banner">
+                <span class="pulse"></span> LIVE SCORE
+                <div class="live-match-detail">
+                    🏃 Obstacle Relay: CBDR 2 <strong>3</strong> - <strong>2</strong> CBDR 3
+                </div>
+            </div>
+
+            <!-- Jadwal -->
+            <div class="schedule-grid">
+                <div class="schedule-card" data-category="day1">
+                    <span class="match-status live">LIVE</span>
+                    <h3>Obstacle Relay Race</h3>
+                    <p>CBDR 2 vs CBDR 3</p>
+                    <p><i class="fas fa-clock"></i> 14:30 WIB</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Lapangan Utara</p>
+                </div>
+                <div class="schedule-card" data-category="day1">
+                    <span class="match-status upcoming">UPCOMING</span>
+                    <h3>Scavenger Hunt</h3>
+                    <p>Semua Tim</p>
+                    <p><i class="fas fa-clock"></i> 10:30 WIB</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Seluruh Area</p>
+                </div>
+                <div class="schedule-card" data-category="day2">
+                    <span class="match-status upcoming">UPCOMING</span>
+                    <h3>House Defense Challenge</h3>
+                    <p>CBDR 4 vs CBDR 5</p>
+                    <p><i class="fas fa-clock"></i> 08:00 WIB</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Lapangan Basket</p>
+                </div>
+            </div>
+
+            <!-- Bracket -->
+            <div class="bracket-section">
+                <h2>🏆 Bracket Triwizard Championship</h2>
+                <div class="bracket">
+                    <div class="bracket-round">
+                        <div class="bracket-team">CBDR 2</div>
+                        <div class="bracket-vs">VS</div>
+                        <div class="bracket-team winner">CBDR 3</div>
+                    </div>
+                    <div class="bracket-connector">→</div>
+                    <div class="bracket-round">
+                        <div class="bracket-team">CBDR 4</div>
+                        <div class="bracket-vs">VS</div>
+                        <div class="bracket-team winner">CBDR 5</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Dormfest Arsana · Panitia CBDR · #ArsanaBersatu</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
